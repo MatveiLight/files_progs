@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <wchar.h>
 #include <locale.h>
@@ -9,8 +10,8 @@ int main(void) {
     wint_t prev = L'\0';
     int count = 0;
 
-    wprintf(L"Введите текст (для завершения введите #):\n");
-
+    wprintf(L"Введите текст (# для завершения):\n");
+    
     while ((ch = getwchar()) != L'#' && ch != WEOF) {
         if (prev == L'т' && ch == L'о') {
             count++;
@@ -19,7 +20,7 @@ int main(void) {
         prev = ch;
     }
 
-    wprintf(L"Количество «то»: %d\n", count);
+    wprintf(L"Количество вхождений то: %d\n", count);
 
     return 0;
 }
