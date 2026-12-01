@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void sort(int *a, int *b) {
+void anynya(int *a, int *b) {
     int temp;
 
     if (*a < *b) {
@@ -15,7 +15,7 @@ int main(void) {
 
     printf("До: a = %d, b = %d\n", a, b);
 
-    sort(&a, &b);
+    anynya(&a, &b);
 
     printf("После: a = %d, b = %d\n", a, b);
 
