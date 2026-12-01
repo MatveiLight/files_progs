@@ -1,25 +1,22 @@
 #include <stdio.h>
 
 int main(void) {
-    int n;
+    int n, i;
+    double sum, factorial;
 
-    while (1) {
-        printf("Введите количество слагаемых N (0 для выхода): ");
-        scanf("%d", &n);
+    printf("Введите N: ");
 
-        if (n <= 0) {
-            break;
-        }
+    while (scanf("%d", &n) == 1 && n > 0) {
+        sum = 0.0;
+        factorial = 1.0;
 
-        double sum = 0.0;
-        double factorial = 1.0;
-
-        for (int i = 1; i <= n; i++) {
-            factorial *= i;
-            sum += 1.0 / factorial;
+        for (i = 1; i <= n; i++) {
+            factorial = factorial * i;
+            sum = sum + 1.0 / factorial;
         }
 
         printf("SUM: %.6f\n", sum);
+        printf("Введите N: ");
     }
 
     return 0;
